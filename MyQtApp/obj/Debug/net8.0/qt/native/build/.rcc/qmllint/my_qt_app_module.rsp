@@ -1,0 +1,12 @@
+-I
+/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build
+-I
+/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build/Application
+-I
+/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build
+-I
+/usr/lib/qt6/qml
+--resource
+/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build/.qt/rcc/qmake_Application.qrc
+--module
+Application

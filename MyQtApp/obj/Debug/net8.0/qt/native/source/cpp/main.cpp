@@ -1,0 +1,77 @@
+#include <QDir>
+#include <QDotNetAdapter>
+#include <QDotNetHost>
+#include <QDotNetRef>
+#include <QDotNetStatic>
+#include <QFile>
+#include <QFileInfo>
+#include <QGuiApplication>
+#include <QQmlApplicationEngine>
+#include <QThread>
+#include <QTimer>
+#include <QtDebug>
+
+QT_DOTNET_HOST(appName);
+
+int main(int argc, char *argv[])
+{
+    auto appDirPath = QFileInfo(argv[0]).absoluteDir().path();
+
+    QGuiApplication app(argc, argv);
+    auto assemblyPath = QDir(appDirPath).filePath(appName);
+    if (!QFile::exists(assemblyPath)) {
+        assemblyPath = QDir(appDirPath)
+            .filePath("MyQtApp.dll");
+    }
+    if (!QFile::exists(assemblyPath)) {
+        qCritical() << "App assembly not found: " << assemblyPath;
+        return -1;
+    }
+
+    QDotNetHost dotNetHost;
+    QStringList args;
+    for (int i = 0; i < argc; ++i)
+        args << argv[i];
+    int dotNetResult = -1;
+    bool dotNetExited = false;
+    auto *dotnetThread = QThread::create(
+        [&args, &app, &dotNetHost, &assemblyPath, &dotNetResult, &dotNetExited]()
+        {
+            dotNetHost.loadApp(assemblyPath, args);
+            dotNetResult = dotNetHost.runApp();
+            dotNetExited = true;
+            app.exit(dotNetResult);
+        });
+    dotnetThread->start();
+
+    int tries = 0;
+    constexpr int maxTries = 10000; // ~1 sec total
+    while (!dotNetExited && !dotNetHost.isReady() && tries++ < maxTries)
+        QThread::usleep(100);
+    if (dotNetExited)
+        return dotNetResult;
+    if (!dotNetHost.isReady()) {
+        qCritical() << ".NET host not ready after timeout.";
+        return -2;
+    }
+
+    QQmlApplicationEngine qmlEngine;
+    QDotNetAdapter::instance().init(
+        QDir(appDirPath).filePath("Qt.DotNet.Adapter.dll"),
+        "Qt.DotNet.Adapter", "Qt.DotNet.Adapter", &dotNetHost, &qmlEngine);
+
+    QtDotNet::call<void>("Qt.DotNet.Adapter, Qt.DotNet.Adapter", "SetMainThread");
+
+
+    QObject::connect(&app, &QGuiApplication::aboutToQuit, &qmlEngine, &QQmlEngine::quit);
+
+    if (dotNetExited)
+        return dotNetResult;
+
+    auto res = app.exec();
+    dotnetThread->wait();
+#ifdef Q_OS_WINDOWS
+    ExitProcess(res);
+#endif
+    return res;
+}

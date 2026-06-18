@@ -1,0 +1,13 @@
+-rootPath
+/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/source
+-cmake-output
+-output-file
+/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build/.qt/qml_imports/my_qt_app_build.cmake
+-importPath
+/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build
+-importPath
+/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build/Application
+-importPath
+/usr/lib/qt6/qml
+-qrcFiles
+/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build/.qt/rcc/qmake_Application.qrc

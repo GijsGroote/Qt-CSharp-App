@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "projectFile": "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/MyQtApp.csproj",
+  "configuration": "Debug",
+  "targetFramework": "net8.0",
+  "qml": {
+    "sourceDir": "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/source",
+    "projectSourceDir": "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/",
+    "buildDirs": [
+      "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build"
+    ],
+    "importPaths": ["/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build/Application", "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/source/qml", "/usr/qml"],
+    "files": [
+
+      { "sourcePath": "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/Main.qml",
+        "uri": "Application",
+        "typeName": "Main",
+        "modulePath": "Application/"
+      }
+    ]
+  },
+  "qmlLanguageServer": {
+    "disableCMakeCalls": true
+  }
+}

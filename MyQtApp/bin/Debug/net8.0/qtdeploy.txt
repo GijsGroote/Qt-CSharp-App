@@ -1,0 +1,2 @@
+./my_qt_appApplication/Main.qml
+Application/qmldir

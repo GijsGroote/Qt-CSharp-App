@@ -1,0 +1,5 @@
+module Application
+typeinfo my_qt_app.qmltypes
+prefer :/qt/qml/Application/
+depends QtQuick
+

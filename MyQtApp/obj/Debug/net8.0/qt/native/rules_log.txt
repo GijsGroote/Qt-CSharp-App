@@ -1,0 +1,15 @@
+MyQtApp::Program
+MyQtApp::Program::System.Boolean Equals(System.Object)
+MyQtApp::Program::System.Int32 GetHashCode()
+MyQtApp::Program::System.String ToString()
+MyQtApp::Program::System.Void .ctor()
+Qt::Bridge::TypeCast
+Qt::Bridge::TypeCast::System.Boolean Equals(System.Object)
+Qt::Bridge::TypeCast::System.Int32 GetHashCode()
+Qt::Bridge::TypeCast::System.String ToString()
+Qt::Bridge::TypeCast::System.Void .ctor()
+Qt::Qml::Modules
+Qt::Qml::Modules::System.Boolean Equals(System.Object)
+Qt::Qml::Modules::System.Int32 GetHashCode()
+Qt::Qml::Modules::System.String Root
+Qt::Qml::Modules::System.String ToString()

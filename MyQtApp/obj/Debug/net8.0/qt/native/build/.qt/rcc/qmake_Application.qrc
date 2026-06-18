@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Application">
+    <file alias="qmldir">/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/Debug/net8.0/qt/native/build/Application/qmldir</file>
+  </qresource>
+</RCC>
+

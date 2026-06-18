@@ -1,0 +1,206 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "QtGroup.Qt.Bridge.CSharp.linux-x64/0.3.0-beta": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/Qt.Bridge.CSharp.Api.dll": {},
+          "lib/net8.0/Qt.Bridge.Utils.Collections.dll": {},
+          "lib/net8.0/Qt.Bridge.Utils.Concurrent.dll": {},
+          "lib/net8.0/Qt.Bridge.Utils.LazyFactory.dll": {},
+          "lib/net8.0/Qt.Bridge.Utils.Text.dll": {},
+          "lib/net8.0/Qt.DotNet.Adapter.dll": {}
+        },
+        "runtime": {
+          "lib/net8.0/Qt.Bridge.CSharp.Api.dll": {},
+          "lib/net8.0/Qt.Bridge.Utils.Collections.dll": {},
+          "lib/net8.0/Qt.Bridge.Utils.Concurrent.dll": {},
+          "lib/net8.0/Qt.Bridge.Utils.LazyFactory.dll": {},
+          "lib/net8.0/Qt.Bridge.Utils.Text.dll": {},
+          "lib/net8.0/Qt.DotNet.Adapter.dll": {}
+        },
+        "build": {
+          "build/net8.0/QtGroup.Qt.Bridge.CSharp.linux-x64.props": {},
+          "build/net8.0/QtGroup.Qt.Bridge.CSharp.linux-x64.targets": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QtGroup.Qt.Bridge.CSharp.linux-x64/0.3.0-beta": {
+      "sha512": "Y3BkexIsc6VFqP1PN6zo1KhOjUiZW2IRaRjce7vq0ahWJ3LMd+buQn0p9j5SevxxgLhm2qAsmMZgp+qFJtouFw==",
+      "type": "package",
+      "path": "qtgroup.qt.bridge.csharp.linux-x64/0.3.0-beta",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.txt",
+        "README.md",
+        "build/net8.0/Qt.Bridge.CSharp.Api.dll",
+        "build/net8.0/Qt.Bridge.CSharp.GenerationRules.dll",
+        "build/net8.0/Qt.Bridge.Utils.Collections.dll",
+        "build/net8.0/Qt.Bridge.Utils.Concurrent.dll",
+        "build/net8.0/Qt.Bridge.Utils.LazyFactory.dll",
+        "build/net8.0/Qt.Bridge.Utils.Text.dll",
+        "build/net8.0/Qt.Bridge.props",
+        "build/net8.0/Qt.Bridge.targets",
+        "build/net8.0/Qt.DotNet.Adapter.dll",
+        "build/net8.0/QtGroup.Qt.Bridge.CSharp.linux-x64.props",
+        "build/net8.0/QtGroup.Qt.Bridge.CSharp.linux-x64.targets",
+        "build/net8.0/System.Collections.Immutable.dll",
+        "build/net8.0/System.CommandLine.dll",
+        "build/net8.0/System.IO.Hashing.dll",
+        "build/net8.0/System.Reflection.Metadata.dll",
+        "build/net8.0/System.Reflection.MetadataLoadContext.dll",
+        "build/net8.0/qbgen",
+        "build/net8.0/qbgen.deps.json",
+        "build/net8.0/qbgen.dll",
+        "build/net8.0/qbgen.runtimeconfig.json",
+        "icon.png",
+        "include/QDotNetAdapter",
+        "include/QDotNetArray",
+        "include/QDotNetAssembly",
+        "include/QDotNetCallback",
+        "include/QDotNetCallbackBase",
+        "include/QDotNetConvert",
+        "include/QDotNetDelegate",
+        "include/QDotNetDynamicObject",
+        "include/QDotNetEventArgs",
+        "include/QDotNetException",
+        "include/QDotNetFunction",
+        "include/QDotNetHost",
+        "include/QDotNetInterface",
+        "include/QDotNetMethodInfo",
+        "include/QDotNetModule",
+        "include/QDotNetObject",
+        "include/QDotNetPropertyEvent",
+        "include/QDotNetPropertyInfo",
+        "include/QDotNetRef",
+        "include/QDotNetSafeMethod",
+        "include/QDotNetSignal",
+        "include/QDotNetStatic",
+        "include/QDotNetType",
+        "include/iqqmlengine.h",
+        "include/iqtapplication.h",
+        "include/iqtresources.h",
+        "include/qdotnetadapter.h",
+        "include/qdotnetarray.h",
+        "include/qdotnetcallback.h",
+        "include/qdotnetconvert.h",
+        "include/qdotnetdelegate.h",
+        "include/qdotnetdynamicobject.h",
+        "include/qdotnetevent.h",
+        "include/qdotnetexception.h",
+        "include/qdotnetfunction.h",
+        "include/qdotnethost.h",
+        "include/qdotnethostfxr.h",
+        "include/qdotnetinterface.h",
+        "include/qdotnetmarshal.h",
+        "include/qdotnetobject.h",
+        "include/qdotnetparameter.h",
+        "include/qdotnetref.h",
+        "include/qdotnetreflection.h",
+        "include/qdotnetsafemethod.h",
+        "include/qdotnetsignal.h",
+        "include/qdotnetstatic.h",
+        "include/qdotnettype.h",
+        "lib/net8.0/Qt.Bridge.CSharp.Api.dll",
+        "lib/net8.0/Qt.Bridge.Utils.Collections.dll",
+        "lib/net8.0/Qt.Bridge.Utils.Concurrent.dll",
+        "lib/net8.0/Qt.Bridge.Utils.LazyFactory.dll",
+        "lib/net8.0/Qt.Bridge.Utils.Text.dll",
+        "lib/net8.0/Qt.DotNet.Adapter.dll",
+        "qtgroup.qt.bridge.csharp.linux-x64.0.3.0-beta.nupkg.sha512",
+        "qtgroup.qt.bridge.csharp.linux-x64.nuspec"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "QtGroup.Qt.Bridge.CSharp.linux-x64 >= 0.3.*-*"
+    ]
+  },
+  "packageFolders": {
+    "/home/gijs/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/MyQtApp.csproj",
+      "projectName": "MyQtApp",
+      "projectPath": "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/MyQtApp.csproj",
+      "packagesPath": "/home/gijs/.nuget/packages/",
+      "outputPath": "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/gijs/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.100"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "dependencies": {
+          "QtGroup.Qt.Bridge.CSharp.linux-x64": {
+            "target": "Package",
+            "version": "[0.3.*-*, )"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.28, 8.0.28]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.linux-x64",
+            "version": "[8.0.28, 8.0.28]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.28, 8.0.28]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.109/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "dMjwD9pKPyg=",
+  "success": true,
+  "projectFilePath": "/home/gijs/Documents/Qt-CSharp-App/MyQtApp/MyQtApp.csproj",
+  "expectedPackageFiles": [
+    "/home/gijs/.nuget/packages/qtgroup.qt.bridge.csharp.linux-x64/0.3.0-beta/qtgroup.qt.bridge.csharp.linux-x64.0.3.0-beta.nupkg.sha512",
+    "/home/gijs/.nuget/packages/microsoft.netcore.app.ref/8.0.28/microsoft.netcore.app.ref.8.0.28.nupkg.sha512",
+    "/home/gijs/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.28/microsoft.aspnetcore.app.ref.8.0.28.nupkg.sha512",
+    "/home/gijs/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.28/microsoft.netcore.app.host.linux-x64.8.0.28.nupkg.sha512"
+  ],
+  "logs": []
+}

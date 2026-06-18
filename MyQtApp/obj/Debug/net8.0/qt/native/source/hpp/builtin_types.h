@@ -1,0 +1,10 @@
+#pragma once
+#include <QtTypes>
+#include <QChar>
+#include <QModelIndex>
+#include <QString>
+#include <QObject>
+#include <QDotNetObject>
+#include <QDotNetType>
+#include <QDotNetArray>
+#include <QUrl>

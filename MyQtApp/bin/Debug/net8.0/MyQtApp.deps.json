@@ -1,0 +1,61 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MyQtApp/1.0.0": {
+        "dependencies": {
+          "QtGroup.Qt.Bridge.CSharp.linux-x64": "0.3.0-beta"
+        },
+        "runtime": {
+          "MyQtApp.dll": {}
+        }
+      },
+      "QtGroup.Qt.Bridge.CSharp.linux-x64/0.3.0-beta": {
+        "runtime": {
+          "lib/net8.0/Qt.Bridge.CSharp.Api.dll": {
+            "assemblyVersion": "0.3.0.0",
+            "fileVersion": "0.3.0.0"
+          },
+          "lib/net8.0/Qt.Bridge.Utils.Collections.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          },
+          "lib/net8.0/Qt.Bridge.Utils.Concurrent.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          },
+          "lib/net8.0/Qt.Bridge.Utils.LazyFactory.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          },
+          "lib/net8.0/Qt.Bridge.Utils.Text.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          },
+          "lib/net8.0/Qt.DotNet.Adapter.dll": {
+            "assemblyVersion": "0.3.0.0",
+            "fileVersion": "0.3.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MyQtApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "QtGroup.Qt.Bridge.CSharp.linux-x64/0.3.0-beta": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Y3BkexIsc6VFqP1PN6zo1KhOjUiZW2IRaRjce7vq0ahWJ3LMd+buQn0p9j5SevxxgLhm2qAsmMZgp+qFJtouFw==",
+      "path": "qtgroup.qt.bridge.csharp.linux-x64/0.3.0-beta",
+      "hashPath": "qtgroup.qt.bridge.csharp.linux-x64.0.3.0-beta.nupkg.sha512"
+    }
+  }
+}

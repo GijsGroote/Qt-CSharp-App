@@ -1,0 +1,107 @@
+{
+    "classes": [
+        {
+            "classInfos": [
+                {
+                    "name": "QML.Element",
+                    "value": "auto"
+                },
+                {
+                    "name": "QML.Singleton",
+                    "value": "true"
+                },
+                {
+                    "name": "DefaultProperty",
+                    "value": "nestedQmlElements"
+                }
+            ],
+            "className": "TypeCast",
+            "lineNumber": 34,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "isConst": true,
+                    "lineNumber": 51,
+                    "name": "asDotNetObject",
+                    "returnType": "const QDotNetObject*"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "obj",
+                            "type": "QObject*"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 55,
+                    "name": "as_MyQtApp_Program",
+                    "returnType": "MyQtApp::Program*"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "isConst": true,
+                    "lineNumber": 58,
+                    "name": "toString",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "obj",
+                            "type": "QVariant"
+                        }
+                    ],
+                    "index": 3,
+                    "isConst": true,
+                    "lineNumber": 61,
+                    "name": "equals",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "isConst": true,
+                    "lineNumber": 64,
+                    "name": "getHashCode",
+                    "returnType": "qint32"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 53,
+                    "name": "nestedQmlElements",
+                    "override": false,
+                    "read": "nestedQmlElements",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QQmlListProperty<QObject>",
+                    "user": false,
+                    "virtual": false
+                }
+            ],
+            "qualifiedClassName": "Qt::Bridge::TypeCast",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "QDotNetObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "typecast.h",
+    "outputRevision": 69
+}
